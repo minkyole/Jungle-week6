@@ -32,6 +32,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
     E[UEngine] --> EE[UEditorEngine]
     EE --> W1[Editor World]
