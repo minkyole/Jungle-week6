@@ -21,11 +21,11 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🏛️ | **엔진 구조** | `FEditorEngine` → `UEngine` / `UEditorEngine` 분리, `UWorld` / `ULevel` |
-| ▶️ | **PIE** | 에디터 월드를 복제(Duplicate)해 PIE 월드 생성 |
-| 🧩 | **컴포넌트** | ActorComponent 분리, 계층 구조 직렬화 · 역직렬화, 아웃라이너(Actor) · 디테일(Component) |
+| 🏛️ | **엔⁠진 구⁠조** | `FEditorEngine` → `UEngine` / `UEditorEngine` 분⁠리, `UWorld` / `ULevel` |
+| ▶️ | **PIE** | 에⁠디⁠터 월⁠드⁠를 복⁠제(Duplicate)해 PIE 월⁠드 생⁠성 |
+| 🧩 | **컴⁠포⁠넌⁠트** | ActorComponent 분⁠리, 계⁠층 구⁠조 직⁠렬⁠화 · 역⁠직⁠렬⁠화, 아⁠웃⁠라⁠이⁠너(Actor) · 디⁠테⁠일(Component) |
 
 > 📂 **주요 파일:** `AActor.*`, `USceneComponent.*`, `UWorld.cpp`, `ULevel.cpp`, `UEditorEngine.*`
 
@@ -48,9 +48,9 @@ flowchart TD
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| grukall, HYOJEONG0213, OOKSUNG, minkyole | 20개 (merge 제외) |
+| grukall, HYOJEONG0213, OOKSUNG, minkyole | 20개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week6/releases/tag/v1.0)
 
